@@ -1,6 +1,6 @@
 # grounded-agents
 
-A minimal, ~325-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, and speculative architecture—without suppressing serious engineering when requirements and stakes are actually confirmed.
+A minimal, ~335-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, and speculative architecture—without suppressing serious engineering when requirements and stakes are actually confirmed.
 
 Zero code. Zero scripts. Zero frameworks. Just one drop-in file: [`AGENTS.md`](./AGENTS.md).
 
@@ -39,14 +39,14 @@ curl -fsSL https://raw.githubusercontent.com/Dankosik/grounded-agents/main/AGENT
 
 | Rule | Failure mode it targets |
 | --- | --- |
-| **Ground to real constraints** | Assumed FAANG scale, unmeasured optimizations, uncontracted compatibility, and arbitrary legacy caps—while explicitly protecting **external trust boundaries** (auth, SSRF, untrusted input, resource caps) and real contracts. |
-| **Earn every mechanism** | Adding *or keeping* unjustified services, abstractions, caches, queues, configs, shims, fallbacks, retries, or checks; endless synthetic puzzle spirals (`synthetic ≠ domain risk`); scattered internal defensive checks (`validate at boundaries; trust internals`). |
+| **Ground to real constraints** | Speculative FAANG scale, unmeasured optimizations (before measuring a baseline), uncontracted compatibility, and arbitrary legacy caps—while explicitly protecting **external trust boundaries** (auth, SSRF, untrusted input, resource caps) and real contracts. |
+| **Keep mechanisms load-bearing** | Adding *or keeping* unjustified services, abstractions, caches, queues, configs, shims, fallbacks, retries, or guards that fail the deletion test; endless synthetic puzzle spirals (`synthetic ≠ domain risk`); scattered internal defensive guards (`validate at external boundaries; trust internal code and types`). |
 | **Complete the change, stay surgical** | Under-editing (leaving broken callers, contracts, or tests behind), bolting V2 onto V1 instead of deleting superseded paths, drive-by refactors on untouched code, and RLHF over-delivery (channeled into a 1-line prose note with its trigger). |
-| **Reuse in order** | Custom wrappers, unnecessary new dependencies, reinventing repo/stdlib/platform capabilities, and guessing APIs or suggesting unrequested upgrades instead of checking the installed version. |
-| **Depth ≠ complexity** | Conflating *analytical rigor* with extra moving parts; calibrates rigor to **irreversible harm** (data loss, security/privacy, money, external side effects) and explicitly permits full-depth engineering when high scale or strict invariants are confirmed. |
-| **Fix causes, test failing premises** | Symptom-hiding guards or swallowed errors, and whack-a-mole debugging loops where repeated patches fail on the same untested premise. |
+| **Reuse in order** | Custom wrappers, unnecessary new dependencies, reinventing repo/stdlib/platform capabilities, and guessing APIs or suggesting unrequested upgrades instead of verifying against the repo's actual versions. |
+| **Rigor ≠ complexity** | Conflating *analytical rigor* with extra moving parts; calibrates rigor to **irreversible harm** (data loss, security/privacy, money, external side effects) and explicitly permits full-depth engineering when high scale or strict invariants are confirmed. |
+| **Fix causes, falsify stuck premises** | Symptom-hiding guards or swallowed errors, and confirmation-bias patching loops where repeated attempts on the same issue fail without falsifying or confirming the underlying premise. |
 | **Evidence over deference** | Sycophantic agreement with flawed requests or pasted AI reviews, review churn where models refuse to return *"already sound, no change needed"*, and overriding the user on taste/product trade-offs. |
-| **Verify directly** | Proxy/self-report verification, weakening or skipping failing checks to turn CI green, brittle wiring mocks or invented gates, and hiding gaps instead of reporting *"unverified"* and naming what wasn't checked. |
+| **Verify directly** | Proxy/self-report verification, weakening or skipping failing tests or gates to turn CI green, tautological tests, internal mocks, or invented gates, and hiding gaps instead of reporting *"unverified"* and naming what remains unverified. |
 
 ## Prior work & evidence
 
@@ -55,6 +55,7 @@ This file synthesizes empirical findings and distilled ideas from practitioner w
 - **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** — inspired surgical-edit discipline and explicit assumptions; `grounded-agents` adds architecture/baseline/domain-risk gating and replaces raw code-minimization with confirmed-stakes symmetry.
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** — inspired the ordered reuse ladder (*existing codebase → stdlib/platform → installed dependencies*), blast-radius completeness ("lazy about the solution, never about the change"), and explicitly naming unverified gaps, without the lazy-dev persona or custom code-comment conventions.
 - **[unclebob/ub-mode](https://github.com/unclebob/ub-mode)**, **[@poteto's pstack](https://github.com/backnotprop/pstack)** / **[noodle](https://github.com/poteto/noodle)**, and **[garrytan/gstack](https://github.com/garrytan/gstack)** (`ETHOS.md`) — inspired *Boundary Discipline*, *Subtract Before You Add*, *Attack the Premise*, *Prove It Works*, *Honest Work* (never weakening or skipping checks), and calibrating rigor to *irreversible user harm*, distilled into a tool-free core without mandatory CLI gate loops, default tool-building, or multi-skill routers.
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (`writing-for-agents`, `tdd`, `diagnosing-bugs`) — inspired sharpening wording with high-prior *leading words* (`load-bearing`, `baseline`, `falsify`, `tautological`, `internal mocks`), removing overloaded terms (`check`, `depth`), and turning soft triggers into binary checks.
 - **Empirical literature & vendor guidance:**
   - [Desai, Wu & Sengamedu (arXiv:2612.04613)](https://arxiv.org/abs/2612.04613) — Over-Engineering Score, enumerated exclusions vs minimality slogans, and GPT-5.x over-suppression.
   - [Zhu, Lim & Kan (arXiv:2609.04061)](https://arxiv.org/abs/2609.04061) — reasoning models over-edit more when unconstrained, and obey scope constraints better when explicitly bounded.
