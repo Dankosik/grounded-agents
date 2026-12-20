@@ -1,6 +1,6 @@
 # grounded-agents
 
-A minimal, ~335-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, and speculative architecture—without suppressing serious engineering when requirements and stakes are actually confirmed.
+A minimal, ~375-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, and speculative architecture—without suppressing serious engineering when requirements and stakes are actually confirmed.
 
 Zero code. Zero scripts. Zero frameworks. Just one drop-in file: [`AGENTS.md`](./AGENTS.md).
 
@@ -46,6 +46,7 @@ curl -fsSL https://raw.githubusercontent.com/Dankosik/grounded-agents/main/AGENT
 | **Rigor ≠ complexity** | Conflating *analytical rigor* with extra moving parts; calibrates rigor to **irreversible harm** (data loss, security/privacy, money, external side effects) and explicitly permits full-depth engineering when high scale or strict invariants are confirmed. |
 | **Fix causes, falsify stuck premises** | Symptom-hiding guards or swallowed errors, and confirmation-bias patching loops where repeated attempts on the same issue fail without falsifying or confirming the underlying premise. |
 | **Evidence over deference** | Sycophantic agreement with flawed requests or pasted AI reviews, review churn where models refuse to return *"already sound, no change needed"*, and overriding the user on taste/product trade-offs. |
+| **Scope verification** | Rerunning the full suite after a local edit that leaves earlier results valid, or assuming a one-line change to a shared contract affects only the edited file. |
 | **Verify directly** | Proxy/self-report verification, weakening or skipping failing tests or gates to turn CI green, tautological tests, internal mocks, or invented gates, and hiding gaps instead of reporting *"unverified"* and naming what remains unverified. |
 
 ## Prior work & evidence
