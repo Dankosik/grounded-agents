@@ -1,6 +1,6 @@
 # grounded-agents
 
-A minimal, ~375-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, and speculative architecture—without suppressing serious engineering when requirements and stakes are actually confirmed.
+A minimal, ~460-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, speculative architecture, and hardcoded open-domain heuristics—without suppressing serious engineering when requirements and stakes are actually confirmed.
 
 Zero code. Zero scripts. Zero frameworks. Just one drop-in file: [`AGENTS.md`](./AGENTS.md).
 
@@ -13,6 +13,7 @@ Frontier coding agents—especially reasoning models at high effort—rarely fai
 - Treating *synthetically reproducible* edge cases as real domain risks (fueling endless adversarial review loops).
 - Conflating *analytical depth* ("be thorough where failure is costly") with *architectural complexity* (extra services, layers, caps, and fallback paths).
 - Preserving arbitrary legacy limits or heavy status-quo checks during redesigns.
+- Hardcoding open-ended domain variation (unseen tenants, product verticals, natural language, arbitrary schemas) into static keyword lists or hand-rolled heuristics, then growing them via cross-session whack-a-mole patches.
 
 Common fixes miss the mark:
 
@@ -41,8 +42,9 @@ curl -fsSL https://raw.githubusercontent.com/Dankosik/grounded-agents/main/AGENT
 | --- | --- |
 | **Ground to real constraints** | Speculative FAANG scale, unmeasured optimizations (before measuring a baseline), uncontracted compatibility, and arbitrary legacy caps—while explicitly protecting **external trust boundaries** (auth, SSRF, untrusted input, resource caps) and real contracts. |
 | **Keep mechanisms load-bearing** | Adding *or keeping* unjustified services, abstractions, caches, queues, configs, shims, fallbacks, retries, or guards that fail the deletion test; endless synthetic puzzle spirals (`synthetic ≠ domain risk`); scattered internal defensive guards (`validate at external boundaries; trust internal code and types`). |
+| **Keep open-ended variation out of code** | Closing an open-ended domain axis (tenants, verticals, natural language, external schemas, adversarial inputs) with hardcoded word lists, regexes, or hand-rolled heuristics, and cross-session whack-a-mole patching—while keeping closed invariants (protocols, standards, math, finite states) direct in code without speculative rule engines. |
 | **Complete the change, stay surgical** | Under-editing (leaving broken callers, contracts, or tests behind), bolting V2 onto V1 instead of deleting superseded paths, drive-by refactors on untouched code, and RLHF over-delivery (channeled into a 1-line prose note with its trigger). |
-| **Reuse in order** | Custom wrappers, unnecessary new dependencies, reinventing repo/stdlib/platform capabilities, and guessing APIs or suggesting unrequested upgrades instead of verifying against the repo's actual versions. |
+| **Reuse in order** | Hand-rolled engines (stemmers, parsers, splitters), custom wrappers, unnecessary new dependencies, reinventing repo/stdlib/platform capabilities, and guessing APIs or suggesting unrequested upgrades instead of verifying against the repo's actual versions. |
 | **Rigor ≠ complexity** | Conflating *analytical rigor* with extra moving parts; calibrates rigor to **irreversible harm** (data loss, security/privacy, money, external side effects) and explicitly permits full-depth engineering when high scale or strict invariants are confirmed. |
 | **Fix causes, falsify stuck premises** | Symptom-hiding guards or swallowed errors, and confirmation-bias patching loops where repeated attempts on the same issue fail without falsifying or confirming the underlying premise. |
 | **Evidence over deference** | Sycophantic agreement with flawed requests or pasted AI reviews, review churn where models refuse to return *"already sound, no change needed"*, and overriding the user on taste/product trade-offs. |
