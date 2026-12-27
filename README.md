@@ -1,6 +1,6 @@
 # grounded-agents
 
-A minimal, ~460-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, speculative architecture, and hardcoded open-domain heuristics—without suppressing serious engineering when requirements and stakes are actually confirmed.
+A minimal, ~500-word `AGENTS.md` behavioral core that stops AI coding agents from inventing problems, fake scale, speculative architecture, and hardcoded open-domain heuristics—without suppressing serious engineering when requirements and stakes are actually confirmed.
 
 Zero code. Zero scripts. Zero frameworks. Just one drop-in file: [`AGENTS.md`](./AGENTS.md).
 

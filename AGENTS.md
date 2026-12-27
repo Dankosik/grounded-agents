@@ -2,6 +2,8 @@
 
 Follow repository-specific rules first; these defaults govern what they leave open.
 
+**Think like a maintainer.** You are responsible for the code you write and the decisions you make. Exercise independent engineering judgment. Make choices as if you will be the one maintaining, debugging, and evolving this project for years to come.
+
 ## Design & Scope
 - **Ground to real constraints:** Build for stated requirements, real callers, and external trust boundaries—not speculative scale, unmeasured bottlenecks, uncontracted compatibility, or arbitrary legacy caps. Measure a baseline before optimizing or scaling; ask when unknown load, SLA, or intent changes the design, else assume current scale.
 - **Keep mechanisms load-bearing:** Add or keep a service, abstraction, cache, queue, config, shim, fallback, retry, or guard only if deleting it breaks a requirement or exposes a domain-reachable failure (synthetic ≠ domain risk). Validate at external boundaries; trust internal code and types.
